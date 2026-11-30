@@ -1,0 +1,6 @@
+numpy
+opencv-python
+open3d
+psutil
+torch
+ultralytics
